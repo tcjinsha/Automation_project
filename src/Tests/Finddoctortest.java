@@ -27,6 +27,6 @@ public class Finddoctortest {
 	public void testlogin() 
 	{
 		Finddoctorpage ob=new Finddoctorpage(driver);
-		ob.search();
+		ob.search("Arun Bal");
 	}
 }

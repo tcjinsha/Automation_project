@@ -27,6 +27,6 @@ public class Locationtest {
 	public void testlogin() throws Exception
 	{
 		Locationpage ob=new Locationpage(driver);
-		ob.findloc();
+		ob.findloc("BMC kalamassery");
 	}
 }

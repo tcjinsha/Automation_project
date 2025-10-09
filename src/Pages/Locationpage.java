@@ -22,12 +22,11 @@ public class Locationpage {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	}
 	//---method creations--------
-	public void findloc() throws Exception
+	public void findloc(String startloc) throws Exception
 	{
 		driver.findElement(contactus).click();
 		JavascriptExecutor js=(JavascriptExecutor)driver;	
-		
-	js.executeScript("arguments[0].scrollIntoView();",driver.findElement(dir));
+	    js.executeScript("arguments[0].scrollIntoView();",driver.findElement(dir));
 		String parentwindow=driver.getWindowHandle();
 		Thread.sleep(500);
 		driver.findElement(dir).click();
@@ -38,7 +37,7 @@ public class Locationpage {
 			 {
 				 driver.switchTo().window(s);
 				 driver.findElement(getloc).click();
-				 driver.findElement(start).sendKeys("BMC kalamassery",Keys.ENTER);
+				 driver.findElement(start).sendKeys(startloc,Keys.ENTER);
 				 Thread.sleep(8000);
 				 driver.close();
 			 }
